@@ -1,0 +1,20 @@
+﻿@model User
+
+@{
+    ViewData["Title"] = "DeleteUser";
+    Layout = "_Layout";
+}
+
+<h1>@ViewData["Title"]</h1>
+
+<div>
+    <form asp-controller="Account" asp-action="DeleteUser" method="post">
+        <div asp-validation-summary="All"></div>
+        <label>USERNAME</label>
+        <input type="text" asp-for="UserName" />
+        
+        <button type="submit">Delete</button>
+    </form>
+
+   
+</div>

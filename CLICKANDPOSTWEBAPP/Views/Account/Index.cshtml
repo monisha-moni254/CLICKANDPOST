@@ -1,0 +1,23 @@
+﻿@model LoginDTO
+
+@{
+    ViewData["Title"] = "Login";
+    Layout = "_Layout";
+}
+
+<h1>@ViewData["Title"]</h1>
+
+<div>
+    <form asp-controller="Account" asp-action="Login" method="post">
+        <div asp-validation-summary="All"></div>
+        <label>USERNAME</label>
+        <input type="text" asp-for="UserName" />
+        <label>PASSWORD</label>
+        <input type="password" asp-for="Password"/>
+        <button type="submit">LOGIN</button>
+    </form>
+
+    <div>New User ?
+        <a asp-controller="Account" asp-action="Register">REGISTER</a>
+<a asp-controller="Account" asp-action="DeleteUser">DELETE USER</a>                </div>
+</div>

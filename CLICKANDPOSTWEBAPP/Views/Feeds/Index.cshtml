@@ -1,0 +1,36 @@
+﻿@model List<FeedDTO>
+
+@{
+    ViewData["Title"] = "Home Page";
+    Layout = "_Layout";
+}
+
+<h1>@ViewData["Title"]</h1>
+
+
+<div>
+
+    <nav>
+        <nav-item>Profile</nav-item>
+        <nav-item>People</nav-item>
+        <nav-item>Log Out</nav-item>
+    </nav>
+    <ul>   
+    
+    @foreach(var item in Model)
+    {
+        <li>
+        <div>@item.Content </div>
+        <div>
+            Posted by @item.UserName
+            <button type="submit"> Subscribe/Unsubscribe</button>
+            </div>
+        </li>
+    }
+    </ul>
+
+    <a asp-controller="Feeds" asp-action="Index" >Get New FEEDS </a>
+
+
+
+</div>

@@ -1,0 +1,23 @@
+﻿@model RegisterDTO
+
+@{
+    ViewData["Title"] = "Register";
+    Layout = "_Layout";
+}
+
+<h1>@ViewData["Title"]</h1>
+
+<div>
+    <form asp-controller="Account" asp-action="Register" method="post">
+        <div asp-validation-summary="All"></div>
+        <label>USERNAME</label>
+        <input type="text" asp-for="UserName" />
+        <label>PASSWORD</label>
+        <input type="password" asp-for="Password" />
+        <label>EMAIL</label>
+        <input type="email" asp-for="Email" />
+        <button type="submit">Register</button>
+    </form>
+
+   
+</div>

@@ -1,0 +1,34 @@
+{
+  "Routes": [
+    {
+      "UpstreamPathTemplate": "/api/Login",
+      "UpstreamHttpMethod": ["POST"],
+      "DownstreamPathTemplate": "/api/Login",
+      "DownstreamScheme": "https",
+      "DownstreamHostAndPorts": [
+        {
+          "Host": "localhost",
+          "Port": 7173
+        }
+      ]
+    },
+
+    {
+      "UpstreamPathTemplate": "/api/feeds",
+      "UpstreamHttpMethod": [ "GET"],
+      "DownstreamPathTemplate": "/api/Home/api/GetAllFeeds",
+      "DownstreamScheme": "https",
+      "DownstreamHostAndPorts": [
+        {
+          "Host": "localhost",
+          "Port": 7231
+        }
+      ]
+    }
+
+  ],
+
+  "GlobalConfiguration": {
+    "BaseUrl": "https://localhost:7050"
+  }
+}

@@ -1,0 +1,23 @@
+@model FeedDTO
+@{
+    ViewData["Title"] = "Post";
+    Layout = "_Layout";
+}
+
+<h1>@ViewData["Title"] </h1>
+
+<div>
+
+    <form asp-controller="Feeds" asp-action="AddFeeds" method="post">
+        <div asp-validation-summary="All"></div>
+       
+        <input type="textarea" asp-for="Content" />
+        
+        
+        <button type="submit">POST</button>
+    </form>
+
+
+
+
+</div>
